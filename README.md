@@ -2,7 +2,7 @@
 
 ## Mobile Product Engineer
 
-I build Android apps around real customer problems, ship small experiments, and keep what the data proves.
+Customer-first mobile product engineering. I build thoughtful mobile experiences, experiment quickly, and measure what matters.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-5B2EAE?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-2E7D5C?style=flat-square&logo=android&logoColor=white)
@@ -18,4 +18,10 @@ I build Android apps around real customer problems, ship small experiments, and 
 <div align="center">
   <img height="150" src="https://github-stats-extended.vercel.app/api?username=damson&show_icons=true&theme=radical&hide_border=true&hide_title=true&icon_color=E7B399&text_color=F4EDE7&bg_color=201D1C" alt="GitHub stats" />
   <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=damson&layout=compact&theme=radical&hide_border=true&title_color=E7B399&text_color=F4EDE7&bg_color=201D1C" alt="Top languages" />
+</div>
+
+<div align="center">
+
+"Useful products are not just built, they are shaped around people, tested with evidence, and improved through iteration."
+
 </div>
