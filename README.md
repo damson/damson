@@ -11,10 +11,6 @@ Customer-first mobile product engineering. I build thoughtful mobile experiences
 
 </div>
 
-- 📱 **Mobile first**: Kotlin and Android, from idea to release
-- 🧪 **Evidence over opinion**: measure, learn, iterate
-- 🤖 **Useful AI**: features people can trust, not demos
-
 <div align="center">
   <img height="150" src="https://github-stats-extended.vercel.app/api?username=damson&show_icons=true&theme=radical&hide_border=true&hide_title=true&icon_color=E7B399&text_color=F4EDE7&bg_color=201D1C" alt="GitHub stats" />
   <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=damson&layout=compact&theme=radical&hide_border=true&title_color=E7B399&text_color=F4EDE7&bg_color=201D1C" alt="Top languages" />
