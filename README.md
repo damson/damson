@@ -16,9 +16,10 @@ Customer-first mobile product engineering. I build thoughtful mobile experiences
   <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=damson&layout=compact&theme=radical&hide_border=true&title_color=E7B399&text_color=F4EDE7&bg_color=201D1C" alt="Top languages" />
 </div>
 
-## .
+---
+
 <div align="center">
-  
+
 "Useful products are not just built, they are shaped around people, tested with evidence, and improved through iteration."
 
 </div>
